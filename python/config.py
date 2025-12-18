@@ -1,7 +1,8 @@
 # Names of GitHub repositories not in stac-api-extensions org
 COMMUNITY_REPOS = [
   # org, repo name
-  ['cedadev', 'stac-context-collections'], 
+  ['cedadev', 'stac-context-collections'],
+  ['Healy-Hyperspatial', 'stac-api-extensions-catalogs-endpoint'],
 ]
 
 # Other extensions that are not on GitHub
